@@ -12,11 +12,11 @@ Strumenti per professionisti che incontrano strutture societarie estere e trasfe
 
 ## Come si usa
 
-Descrivete la situazione in una conversazione e Claude carica la skill pertinente. Per il conteggio dei giorni, fornite le date di ingresso e uscita e Claude esegue il calcolo con lo script incluso.
+Descrivete la situazione in una conversazione e Claude carica la skill pertinente. Per il conteggio dei giorni, fornite le date di ingresso e uscita e Claude esegue il calcolo.
 
 ## Dati
 
-Il plugin non include connettori e non invia dati a nessun servizio esterno. Lo script di calcolo dei giorni gira nell'ambiente in cui lavora Claude, sulle date che fornite, e non apre connessioni di rete. Non contiene tariffe né informazioni riservate.
+Il plugin non include connettori e non invia dati a nessun servizio esterno. Contiene solo istruzioni in testo, nessun programma: le date che fornite restano nella vostra conversazione con Claude. Non contiene tariffe né informazioni riservate.
 
 ## Limiti
 

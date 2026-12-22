@@ -1,7 +1,7 @@
 {
   "name": "studio-panama-italia",
   "displayName": "Studio Panama Italia",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "description": "Strumenti per professionisti che incontrano strutture societarie estere e trasferimenti di residenza: conteggio dei giorni di presenza fisica, inquadramento documentale di una LLC statunitense o di una società panamense, e preparazione del fascicolo documentale per la residenza a Panama.",
   "author": {
     "name": "Studio Panama Italia",
@@ -15,7 +15,7 @@
     "panama",
     "expat"
   ],
-  "icon": "./icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://studiopanamaitalia.com",
   "supportUrl": "https://studiopanamaitalia.com/contatti",
   "privacyPolicyUrl": "https://studiopanamaitalia.com/privacy-policy",

@@ -10,27 +10,28 @@ Questa skill esegue aritmetica sulle date. Non applica soglie di legge e non sta
 ## Procedura
 
 1. Raccogliere i soggiorni dall'utente: una coppia di date per ogni ingresso e uscita. Se fornisce timbri del passaporto, biglietti o un calendario, trascriverli in quel formato e mostrargli la trascrizione prima di calcolare, perché un errore di trascrizione si propaga a tutto il risultato.
-2. Scrivere i soggiorni in un file di testo, una riga per soggiorno:
-
-   ```
-   2027-01-14,2027-02-02
-   2027-04-03,2027-04-19
-   ```
-
+2. Controllare le date prima di contare: ogni data deve esistere nel calendario e ogni uscita deve essere uguale o successiva al suo ingresso. Se una riga non torna, chiedere conferma all'utente.
 3. Chiedere quale criterio di conteggio si applica, perché il risultato cambia:
    - **giorni solari**: il giorno di ingresso e quello di uscita contano entrambi
-   - **notti**: contano solo le notti trascorse
+   - **notti**: contano le notti trascorse, cioè dal giorno di ingresso compreso al giorno di uscita escluso
 
    Se l'utente non sa quale si applica al suo caso, calcolare entrambi e presentarli affiancati, dicendo che la scelta dipende dall'ordinamento e va verificata.
 
-4. Eseguire:
+4. Contare per ogni paese separatamente. Quando l'esecuzione di codice è disponibile, eseguire il conteggio con il codice invece che a mente. Regole:
+   - espandere ogni soggiorno nelle singole date e attribuire ogni data al proprio anno solare, così un soggiorno a cavallo di capodanno si divide fra i due anni
+   - contare ogni data una volta sola, anche quando compare in due soggiorni nello stesso paese
+   - tenere conto degli anni bisestili
 
-   ```
-   python3 ${CLAUDE_SKILL_DIR}/scripts/giorni.py soggiorni.txt
-   python3 ${CLAUDE_SKILL_DIR}/scripts/giorni.py soggiorni.txt --criterio notti
-   ```
+5. Riportare il totale per anno solare. Se due soggiorni nello stesso paese si sovrappongono, segnalarlo: di solito significa che uno dei due è stato trascritto male.
 
-5. Riportare il totale per anno solare. Se lo script segnala soggiorni sovrapposti, riportare l'avviso: i giorni comuni sono contati una volta sola, ma la sovrapposizione di solito significa che un soggiorno è stato trascritto male.
+### Esempio di controllo
+
+Soggiorni: dal 28 dicembre 2026 al 3 gennaio 2027, e dal 1 al 10 marzo 2027.
+
+| Anno | Giorni solari | Notti |
+|---|---|---|
+| 2026 | 4 | 4 |
+| 2027 | 13 | 11 |
 
 ## Cosa dire e cosa non dire
 
