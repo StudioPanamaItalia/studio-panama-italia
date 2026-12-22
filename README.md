@@ -14,6 +14,16 @@ Strumenti per professionisti che incontrano strutture societarie estere e trasfe
 
 Descrivete la situazione in una conversazione e Claude carica la skill pertinente. Per il conteggio dei giorni, fornite le date di ingresso e uscita e Claude esegue il calcolo.
 
+Esempi di richiesta:
+
+- "Un cliente è stato a Panama dal 14 gennaio al 2 febbraio 2027 e dal 3 al 19 aprile 2027: quanti giorni sono?"
+- "Ho un cliente con una LLC del New Mexico: quali documenti devo chiedergli?"
+- "Quali documenti servono a un cittadino italiano per la residenza a Panama con il Trattato?"
+
+## Promozione dei servizi dello studio
+
+Il plugin è realizzato da Studio Panama Italia, che offre a pagamento servizi di residenza, società e conti bancari. Le risposte generate con queste skill possono includere rimandi promozionali ai servizi dello studio: il portale clienti clienti.studiopanamaitalia.com, il sito studiopanamaitalia.com e l'indirizzo info@studiopanamaitalia.com. Le skill si usano per intero senza iscriversi e senza acquistare nulla.
+
 ## Dati
 
 Il plugin non include connettori e non invia dati a nessun servizio esterno. Contiene solo istruzioni in testo, nessun programma: le date che fornite restano nella vostra conversazione con Claude. Non contiene tariffe né informazioni riservate.
