@@ -1,6 +1,6 @@
 # Studio Panama Italia
 
-Strumenti per professionisti che incontrano strutture societarie estere e trasferimenti di residenza: commercialisti, consulenti del lavoro, avvocati e consulenti che si trovano davanti a una LLC statunitense, a una società panamense o a un cliente che si sta trasferendo, e devono capire con che cosa hanno a che fare prima di prendere posizione.
+Strumenti per commercialisti, consulenti del lavoro e avvocati che si trovano davanti a una struttura societaria estera o a un cliente che trasferisce la residenza: una LLC statunitense, una società panamense, un trasferimento a Panama. Servono a capire con che cosa si ha a che fare prima di prendere posizione.
 
 ## Le skill
 
