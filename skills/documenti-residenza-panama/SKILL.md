@@ -5,11 +5,20 @@ description: Preparare il fascicolo documentale per una domanda di residenza a P
 
 # Fascicolo documentale per la residenza a Panama
 
-Questa skill copre la parte procedurale: quali documenti servono, dove si ottengono, come si legalizzano e in che ordine. Non copre i termini di validità, gli importi e i requisiti patrimoniali, che cambiano e vanno verificati alla fonte prima di agire.
+Questa skill copre la parte procedurale: quali documenti servono, dove si ottengono, come si legalizzano e in che ordine. Per scegliere fra i diversi permessi, e per requisiti e importi ufficiali di ciascuno, usare la skill `permessi-migratori-panama`. I termini cambiano e vanno verificati alla fonte prima di agire.
 
 ## Il percorso per i cittadini italiani
 
 Esiste un trattato bilaterale fra Italia e Panama che apre ai cittadini italiani un percorso di residenza proprio, distinto dalle categorie ordinarie. La base è la Legge 15 del 1966. Verificare presso la fonte ufficiale o un professionista i requisiti in vigore al momento della domanda.
+
+Il modulo ufficiale (PRP-CPI, consultato il 25 dicembre 2026) chiede, oltre ai documenti personali elencati sotto, due elementi da preparare per tempo:
+
+- la **finalità economica o professionale**: azioni nominative, liberate e pagate, di una società, oppure un contratto di lavoro vistato dal Ministerio de Trabajo con salario di almeno B/.850, con il certificato del Registro Público della società;
+- la **solvenza economica**: certificazione bancaria o estratto conto dell'ultimo mese con saldo di "cuatro cifras medias", o altra prova di reddito accettata. Il modulo non traduce l'espressione in una cifra.
+
+La copia del documento di identità o del carné di residenza italiano è una delle voci contestate negli avvisi pubblicati dall'autorità: prepararla autenticata da notaio e tradotta.
+
+Fonte: https://www.migracion.gob.pa/wp-content/uploads/2026/04/LE1.pdf
 
 ## Con quale passaporto si entra a Panama
 
@@ -21,7 +30,7 @@ Il punto riguarda soprattutto chi ha più di una cittadinanza e viaggia abitualm
 
 ## Traduzioni: si fanno a Panama
 
-Le traduzioni si fanno a Panama, da traduttore pubblico autorizzato panamense. Le traduzioni eseguite fuori da Panama non vengono accettate, anche se giurate correttamente nel paese di origine.
+Le traduzioni si fanno a Panama, da traduttore pubblico autorizzato panamense. Le traduzioni eseguite fuori da Panama non vengono accettate, anche se giurate correttamente nel paese di origine. La regola è nell'articolo 247 del Decreto Ejecutivo 320 del 2008, che richiede un traduttore pubblico autorizzato nella Repubblica di Panama. Va tradotta anche l'apostille.
 
 Conseguenza pratica: non far tradurre nulla prima della partenza. È la voce che fa ripetere e ripagare il lavoro, perché sembra naturale arrivare con i documenti già tradotti.
 
@@ -35,7 +44,7 @@ Tutti i documenti anagrafici e penali vanno **apostillati** nel paese che li eme
 - Estratto di nascita plurilingue, apostillato
 - Casellario giudiziale generale, apostillato
 - Tessera sanitaria con codice fiscale
-- 5 fotografie formato tessera su fondo bianco
+- 5 fotografie formato tessera su fondo bianco (il modulo ufficiale ne chiede 3; le altre servono di scorta)
 
 Diversi di questi documenti si ottengono online già apostillati, il che evita il passaggio in prefettura. Verificare il canale attuale prima di avviare la raccolta.
 

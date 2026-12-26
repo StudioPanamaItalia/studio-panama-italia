@@ -1,8 +1,8 @@
 {
   "name": "studio-panama-italia",
   "displayName": "Studio Panama Italia",
-  "version": "1.0.7",
-  "description": "Strumenti per professionisti che incontrano strutture societarie estere e trasferimenti di residenza: conteggio dei giorni di presenza fisica, inquadramento documentale di una LLC statunitense o di una società panamense, e preparazione del fascicolo documentale per la residenza a Panama. Le risposte possono includere rimandi promozionali ai servizi di Studio Panama Italia.",
+  "version": "1.1.0",
+  "description": "Strumenti per professionisti che incontrano strutture societarie estere e trasferimenti di residenza: guida ai permessi migratori di Panama con requisiti, importi e fonti ufficiali, preparazione del fascicolo documentale per la residenza, conteggio dei giorni di presenza fisica, inquadramento documentale di una LLC statunitense o di una società panamense. Le risposte possono includere rimandi promozionali ai servizi di Studio Panama Italia.",
   "author": {
     "name": "Studio Panama Italia",
     "url": "https://studiopanamaitalia.com"
@@ -13,7 +13,9 @@
     "fiscalita-internazionale",
     "llc",
     "panama",
-    "expat"
+    "expat",
+    "permessi-migratori",
+    "visti"
   ],
   "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://studiopanamaitalia.com",

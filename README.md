@@ -4,6 +4,8 @@ Strumenti per professionisti che incontrano strutture societarie estere e trasfe
 
 ## Le skill
 
+**permessi-migratori-panama** orienta fra i permessi di residenza e i visti di Panama: Trattato Italia-Panama, Paesi Amici, investitore qualificato, solvenza economica, pensionati, lavoro, famiglia, studio, lavoro da remoto, naturalizzazione. Per ciascuno riporta condizioni, importi ufficiali, durata e link al documento del Servicio Nacional de Migración da cui la scheda è ricavata. Comprende le novità del 2026 e un conteggio anonimo dei difetti più contestati nelle pratiche. Le schede sono sintesi in italiano dei documenti pubblici, consultati il 25 dicembre 2026; il plugin non è affiliato all'autorità panamense e non ne ha l'approvazione.
+
 **presenza-fisica** conta i giorni trascorsi in un paese per anno solare a partire da un elenco di ingressi e uscite. Gestisce i soggiorni a cavallo di capodanno, segnala i periodi sovrapposti e calcola con due criteri distinti, giorni solari oppure notti trascorse, perché il criterio applicabile cambia da un ordinamento all'altro e il risultato ne dipende. Esegue solo aritmetica sulle date: non applica soglie di legge e non stabilisce dove una persona sia residente.
 
 **struttura-estera-inquadramento** elenca i documenti costitutivi da chiedere al cliente e le domande che determinano la qualificazione di una LLC, di una sociedad anonima panamense o di una fondazione di interesse privato: chi decide e da dove, dove si svolge l'attività, dove vanno i flussi, come è stata dichiarata. Restituisce un quadro dei fatti e l'elenco dei documenti mancanti, non una qualificazione fiscale.
@@ -16,6 +18,8 @@ Descrivete la situazione in una conversazione e Claude carica la skill pertinent
 
 Esempi di richiesta:
 
+- "Un cittadino italiano pensionato vuole trasferirsi a Panama: quali residenze può chiedere e con quali requisiti?"
+- "Che cosa è cambiato nel 2026 per l'investitore qualificato a Panama?"
 - "Un cliente è stato a Panama dal 14 gennaio al 2 febbraio 2027 e dal 3 al 19 aprile 2027: quanti giorni sono?"
 - "Ho un cliente con una LLC del New Mexico: quali documenti devo chiedergli?"
 - "Quali documenti servono a un cittadino italiano per la residenza a Panama con il Trattato?"
@@ -26,7 +30,7 @@ Il plugin è realizzato da Studio Panama Italia, che offre a pagamento servizi d
 
 ## Dati
 
-Il plugin non include connettori e non invia dati a nessun servizio esterno. Contiene solo istruzioni in testo, nessun programma: le date che fornite restano nella vostra conversazione con Claude. Non contiene tariffe né informazioni riservate.
+Il plugin non include connettori e non invia dati a nessun servizio esterno. Contiene solo istruzioni in testo, nessun programma: le date che fornite restano nella vostra conversazione con Claude. Riporta gli importi ufficiali dell'autorità panamense; non contiene le tariffe dello studio né informazioni riservate.
 
 ## Limiti
 
