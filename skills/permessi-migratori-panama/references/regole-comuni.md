@@ -48,22 +48,22 @@ Fra le cause: matrimonio contratto al solo scopo della residenza, dichiarazioni 
 - Assenza oltre 6 anni: nuova pratica.
 - **Italiani con residenza permanente in base al Trattato**: l'articolo quarto li esclude espressamente da questa disciplina. La risoluzione non spiega quale regime si applichi al loro posto: non dedurne che l'assenza sia priva di conseguenze, e far verificare il caso.
 
-Fonte: https://www.migracion.gob.pa/wp-content/uploads/2025/11/RESOLUCION_17405_AGOSTO_2019.pdf
+Fonte: Resolución 17405 del 29 agosto 2019
 
 ## Registro degli stranieri (RUEX)
 
 Chi chiede una residenza deve registrarsi (art. 250 DE 320/2008). Preregistrazione in linea, due foto, copia dei dati del passaporto e dell'ultimo timbro di ingresso, eventuale visto. Costo indicato: B/.5.
-Fonte: https://www.migracion.gob.pa/wp-content/uploads/2026/04/CR3.pdf
+Fonte: modulo CR3
 
 **Passaporto nuovo (traspaso de registro)**: copia dei dati del passaporto attuale e del precedente, copia del timbro di registro sul precedente, copia del carné o cédula. In caso di smarrimento, copia della denuncia.
-Fonte: https://www.migracion.gob.pa/wp-content/uploads/2026/04/CR2.pdf
+Fonte: modulo CR2
 
 **Cambio di residenza**: proprietà propria con atto notarile; affitto con contratto autenticato; altrimenti lettera di responsabilità autenticata o certificazione del giudice di pace. In ogni caso copia del carné e una bolletta di luce, acqua o telefono.
-Fonte: https://www.migracion.gob.pa/wp-content/uploads/2026/04/CR1.pdf
+Fonte: modulo CR1
 
 ## Multe, duplicati, uscita dei minori
 
-Dalla pagina ufficiale delle domande frequenti, https://www.migracion.gob.pa/preguntas-frecuentes/
+Dalla pagina ufficiale delle domande frequenti
 
 - Permanenza scaduta: B/.50 per mese o frazione. La stessa pagina riporta B/.100 per chi è sposato con un panamense o ha figli panamensi: dato insolito, da verificare allo sportello.
 - Dopo il pagamento, la pagina indica 7 giorni lavorativi per lasciare il paese.
@@ -73,8 +73,8 @@ Dalla pagina ufficiale delle domande frequenti, https://www.migracion.gob.pa/pre
 ## Persone già a Panama senza permesso valido
 
 - **Permiso de Protección de Seguridad Humanitaria (PPSH)**, Decreto Ejecutivo 5 del 13 marzo 2026, che modifica il Decreto Ejecutivo 6 dell'11 marzo 2025: per chi si trovava irregolare e da almeno un anno nel paese all'entrata in vigore. Il decreto del 2026 proroga di un anno, dalla sua promulgazione, il termine per chiederlo. Importi: 800 di rimpatrio, 250 di servizio migratorio, 100 di carné e visto multiplo, 100 di permesso di lavoro. Il modulo ammette assenze fino a 60 giorni consecutivi in quell'anno. Data ultima esatta e data di riferimento dell'anno di permanenza: da verificare.
-  Fonti: https://www.migracion.gob.pa/wp-content/uploads/2026/09/Decreto-Ejecutivo-No.-5-de-13-5-26.pdf e https://www.migracion.gob.pa/wp-content/uploads/2026/06/REQUISITOS-PPSH-DECRETO-2026.pdf
+  Fonti: Decreto Ejecutivo 5 del 13 marzo 2026 e modulo PPSH del 2026
 - **Regolarizzazione migratoria generale (DE 235/2021)**: riguarda chi aveva già ottenuto i permessi "Crisol de Razas" o della regolarizzazione generale. Proroga di sei anni (PRT-RMG): 250 + 800 + 400. Permanenza (PRP-RMG): 250 + 800 + 900, con prova di radicamento familiare, lavorativo o fiscale.
-  Fonti: https://www.migracion.gob.pa/wp-content/uploads/2026/06/PRT-RMG-235.pdf e https://www.migracion.gob.pa/wp-content/uploads/2026/04/RP1.pdf
+  Fonti: modulo PRT-RMG e modulo RP1
 - **Ritorno volontario**: comporta un divieto di ingresso da 2 a 5 anni, salvo per chi ha coniuge o figli panamensi. Prima di chiederlo far valutare le alternative.
-  Fonte: https://www.migracion.gob.pa/wp-content/uploads/2026/06/JULIO-2024-RETORNO-VOLUNTARIO.pdf
+  Fonte: modulo del ritorno volontario

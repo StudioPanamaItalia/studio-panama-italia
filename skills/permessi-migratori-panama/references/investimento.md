@@ -54,7 +54,7 @@ Il **Decreto Ejecutivo 17 dell'8 settembre 2026** (Gaceta Oficial 30613 del 16 s
 - Calcolando dal 16 settembre 2026, i due termini cadrebbero a metà marzo e a metà settembre 2027: far confermare la data esatta.
 
 Il testo ufficiale è una scansione: le cifre sono state lette con riconoscimento ottico e confrontate con il commento di uno studio legale panamense.
-Fonti: https://www.migracion.gob.pa/wp-content/uploads/2026/09/Decreto-Ejecutivo-No.-17-de-8-9-2026.pdf · https://www.legal500.com/intelligence/panama/immigration/nuevo-decreto-de-residencia-por-inversionista-calificado-en-panam%C3%A1
+Fonti: Decreto Ejecutivo 17 dell'8 settembre 2026 · commento dello studio legale Icaza, González-Ruiz & Alemán
 
 ## Solvenza economica propria (artt. 191-195 DE 320/2008)
 
@@ -72,7 +72,7 @@ Per la permanenza i moduli di ottobre 2026 chiedono anche il Paz y Salvo Naciona
 
 Modalità mista: il modulo di ottobre 2026 elenca 300.000 sia per l'immobile sia per il deposito, mentre l'articolo 194 e la versione di aprile 2026 chiariscono che 300.000 è la somma dei due. Far confermare.
 
-Fonti: https://www.migracion.gob.pa/wp-content/uploads/2026/10/PERMISO-PROVISONAL-DE-RESIDENTE-PERMANENTE-POR-RAZONES-DE-SOLVENCIA-ECONOMICA-POR-APERTURA-DE-DEPOSITO-A-PLAZO-FIJO.pdf · https://www.migracion.gob.pa/wp-content/uploads/2026/10/PERMISO-PROVISONAL-DE-RESIDENTE-PERMANENTE-POR-RAZONES-DE-SOLVENCIA-ECONOMICA-POR-INVERSION-EN-BIENES-INMUEBLES-1.pdf · https://www.migracion.gob.pa/wp-content/uploads/2026/10/PERMISO-PROVISONAL-DE-RESIDENTE-PERMANENTE-PORPOR-RAZONES-DE-SOLVENCIA-ECONOMICA-PROPIA-POR-INVERSION-MIXTA-DEPOSITO-A-PLAZO-FIJO-Y-BIENES-INMUEBLES.pdf · https://www.migracion.gob.pa/wp-content/uploads/2026/04/RP6.pdf
+Fonti: modulo PPT-SEP-DPF di ottobre 2026 · modulo PPT-SEP-IBM di ottobre 2026 · modulo PPT-SEP-IM di ottobre 2026 · modulo RP6
 
 ## Macroimpresa (PPT-IME, poi PRP-IME; artt. 185-190)
 
@@ -81,7 +81,7 @@ Fonti: https://www.migracion.gob.pa/wp-content/uploads/2026/10/PERMISO-PROVISONA
 - Bonifico dall'estero obbligatorio fra le prove dell'investimento; tre prove della sede; dichiarazione dei redditi; Aviso de Operación; certificazione di un contabile autorizzato.
 - 2 anni, poi permanenza. Familiari: 2.000 in più ciascuno.
 
-Fonte: https://www.migracion.gob.pa/wp-content/uploads/2026/04/RP3.pdf
+Fonte: modulo RP3
 
 ## Riforestazione
 
@@ -89,19 +89,19 @@ Fonte: https://www.migracion.gob.pa/wp-content/uploads/2026/04/RP3.pdf
 - **Temporanea (PPT-IFOR)**: da 80.000.
 - Documenti: registro forestale del Ministerio de Ambiente, certificazione di contabile autorizzato, azioni o contratto con l'impresa, Registro Público, prova bancaria dei fondi.
 
-Fonti: https://www.migracion.gob.pa/wp-content/uploads/2026/04/RP2.pdf · https://www.migracion.gob.pa/wp-content/uploads/2026/04/RI2.pdf
+Fonti: modulo RP2 · modulo RI2
 
 ## Agricoltura e acquacoltura (PRT-AI)
 
 Da 60.000 a titolo personale, più 500 per familiare. Residenza temporanea, periodi biennali fino a 6 anni. Servono Registro Único Agropecuario, certificazione contabile, titolo o affitto del fondo, certificazione bancaria.
 
-Fonte: https://www.migracion.gob.pa/wp-content/uploads/2026/04/RI1.pdf
+Fonte: modulo RI1
 
 ## Zone e settori speciali
 
 | Via | Minimo | Requisito caratteristico | Fonte |
 |---|---|---|---|
-| Panamá Pacífico (artt. 206-208) | 250.000 | Certificato dell'Agenzia, almeno 3 dipendenti panamensi | https://www.migracion.gob.pa/wp-content/uploads/2026/04/PE3.pdf |
-| Zone per l'esportazione (artt. 211-213) | 250.000 | Certificazioni del Ministerio de Comercio e del promotore | https://www.migracion.gob.pa/wp-content/uploads/2026/04/PE5.pdf |
-| Call center per l'esportazione (artt. 214-216) | Stessi requisiti delle zone per l'esportazione | Licenza certificata dall'autorità dei servizi pubblici | https://www.migracion.gob.pa/wp-content/uploads/2026/04/PE6.pdf |
-| Cinema e audiovisivo (artt. 217-219) | Oltre 150.000 | Certificazione della Comisión Fílmica | https://www.migracion.gob.pa/wp-content/uploads/2026/04/PE7.pdf |
+| Panamá Pacífico (artt. 206-208) | 250.000 | Certificato dell'Agenzia, almeno 3 dipendenti panamensi | modulo PE3 |
+| Zone per l'esportazione (artt. 211-213) | 250.000 | Certificazioni del Ministerio de Comercio e del promotore | modulo PE5 |
+| Call center per l'esportazione (artt. 214-216) | Stessi requisiti delle zone per l'esportazione | Licenza certificata dall'autorità dei servizi pubblici | modulo PE6 |
+| Cinema e audiovisivo (artt. 217-219) | Oltre 150.000 | Certificazione della Comisión Fílmica | modulo PE7 |

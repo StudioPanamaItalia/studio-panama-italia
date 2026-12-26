@@ -36,4 +36,4 @@ Negli avvisi ricorre un difetto preciso: la copia del **documento di identità o
 
 Dopo la notifica si hanno 15 giorni lavorativi per integrare (art. 34 DL 3/2008).
 
-Fonte: avvisi pubblicati su https://www.migracion.gob.pa/. I nomi contenuti negli avvisi non sono riportati e non vanno cercati né citati.
+Fonte: avvisi pubblicati sul sito del Servicio Nacional de Migración I nomi contenuti negli avvisi non sono riportati e non vanno cercati né citati.

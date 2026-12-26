@@ -1,6 +1,6 @@
 # Novità del 2026
 
-Consultazione: 25 dicembre 2026. Fonte dell'elenco: https://www.migracion.gob.pa/decretos/2026-2/
+Consultazione: 25 dicembre 2026. Fonte dell'elenco: pagina ufficiale dei decreti 2026
 
 | Data | Atto | Che cosa cambia |
 |---|---|---|

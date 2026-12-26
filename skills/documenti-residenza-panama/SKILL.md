@@ -18,7 +18,7 @@ Il modulo ufficiale (PRP-CPI, consultato il 25 dicembre 2026) chiede, oltre ai d
 
 La copia del documento di identità o del carné di residenza italiano è una delle voci contestate negli avvisi pubblicati dall'autorità: prepararla autenticata da notaio e tradotta.
 
-Fonte: https://www.migracion.gob.pa/wp-content/uploads/2026/04/LE1.pdf
+Fonte: modulo LE1
 
 ## Con quale passaporto si entra a Panama
 

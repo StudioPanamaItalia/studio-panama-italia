@@ -1,122 +1,96 @@
 # Fonti ufficiali consultate
 
-Consultazione: 25 dicembre 2026. Il sito del Servicio Nacional de Migración può sostituire i file: se un link non risponde, cercare il documento dalla pagina dei permessi o dei decreti.
+Consultazione: 25 dicembre 2026. Tutti i moduli e gli atti sono pubblicati sul sito del Servicio Nacional de Migración di Panama (migracion.gob.pa), nelle pagine dei permessi, della naturalizzazione e dei decreti. Per ritrovarli cercare il codice o il numero indicato.
 
 ## Norme di base
-- Decreto Ley 3 del 22 febbraio 2008: https://www.acnur.org/fileadmin/Documentos/BDL/2008/6077.pdf
-- Decreto Ejecutivo 320 dell'8 agosto 2008, testo originario: https://www.refworld.org/sites/default/files/2024-09/14572.pdf
-- Decreto Ejecutivo 26 del 2 marzo 2009, modifiche: https://www.gacetaoficial.gob.pa/storage/gacetas/2009/03/26238/16775.pdf
+- Decreto Ley 3 del 22 febbraio 2008, Gaceta Oficial 25986 del 26 febbraio 2008
+- Decreto Ejecutivo 320 dell'8 agosto 2008, Gaceta Oficial 26104 del 13 agosto 2008, letto nel testo originario
+- Decreto Ejecutivo 26 del 2 marzo 2009, che lo modifica, Gaceta Oficial 26238 dell'11 marzo 2009
 
-## Moduli, decreti e risoluzioni per scheda
-
-### contestazioni-frequenti.md
-- https://www.migracion.gob.pa/
-
-### famiglia.md
-- https://www.migracion.gob.pa/wp-content/uploads/2026/04/RD1.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/04/RD2.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/04/RD3.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/04/RF1.pdf
-
-### investimento.md
-- https://www.migracion.gob.pa/wp-content/uploads/2026/04/PE3.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/04/PE5.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/04/PE6.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/04/PE7.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/04/RI1.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/04/RI2.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/04/RP2.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/04/RP3.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/04/RP6.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/09/Decreto-Ejecutivo-No.-17-de-8-9-2026.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/10/PERMISO-PROVISONAL-DE-RESIDENTE-PERMANENTE-POR-RAZONES-DE-SOLVENCIA-ECONOMICA-POR-APERTURA-DE-DEPOSITO-A-PLAZO-FIJO.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/10/PERMISO-PROVISONAL-DE-RESIDENTE-PERMANENTE-POR-RAZONES-DE-SOLVENCIA-ECONOMICA-POR-INVERSION-EN-BIENES-INMUEBLES-1.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/10/PERMISO-PROVISONAL-DE-RESIDENTE-PERMANENTE-PORPOR-RAZONES-DE-SOLVENCIA-ECONOMICA-PROPIA-POR-INVERSION-MIXTA-DEPOSITO-A-PLAZO-FIJO-Y-BIENES-INMUEBLES.pdf
-
-### lavoro.md
-- https://www.migracion.gob.pa/wp-content/uploads/2025/11/DECRETO_EJECUTIVO_238.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/04/EL2.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/04/PM11.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/04/PM7.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/04/PM8.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/04/PM9.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/04/RL1.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/04/RT1.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/04/RT2.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/04/RT3.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/04/RT4.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/04/RT5.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/04/RT6.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/04/RT7.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/04/RTP1.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/04/RTP10.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/04/RTP11.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/04/RTP12.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/04/RTP13.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/04/RTP14.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/04/RTP2.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/04/RTP7.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/04/RTP9.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/09/Decreto-Ejecutivo-No.-7-de-17-05-26.pdf
-
-### naturalizzazione.md
-- https://www.migracion.gob.pa/wp-content/uploads/2026/04/NAT2.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/04/NAT5-1.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/09/Resolucion-51973-de-10-9-26.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/10/FlujogramanaturalizacionPanama.pdf
-
-### novita-2026.md
-- https://www.migracion.gob.pa/decretos/2026-2/
-
-### pensione-rendita.md
-- https://www.migracion.gob.pa/wp-content/uploads/2026/04/PE1.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/04/PE2.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/06/2-REQUISITOS-PARA-LAS-EXONERACIONES-DE-VEHICULOS.pdf
-
-### regole-comuni.md
-- https://www.migracion.gob.pa/preguntas-frecuentes/
-- https://www.migracion.gob.pa/wp-content/uploads/2025/11/RESOLUCION_17405_AGOSTO_2019.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/04/CR1.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/04/CR2.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/04/CR3.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/04/RP1.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/06/JULIO-2024-RETORNO-VOLUNTARIO.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/06/PRT-RMG-235.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/06/REQUISITOS-PPSH-DECRETO-2026.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/09/Decreto-Ejecutivo-No.-5-de-13-5-26.pdf
-
-### studio-ricerca-religiosi.md
-- https://www.migracion.gob.pa/wp-content/uploads/2026/04/DECRETO-EJECUTIVO-3-DE-6-DE-FEBRERO-DE-2026.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/04/RE1.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/04/RE2.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/04/RE3.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/04/RE4.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/04/RR1.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/04/RR2.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/04/RRL1.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/06/check-list-CIENTIFICOS-Talentos.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/09/Decreto-Ejecutivo-No.-6-de-20-05-26.pdf
-
-### trattato-paesi-amici.md
-- https://www.migracion.gob.pa/wp-content/uploads/2026/04/DECRETO_226.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/04/LE1.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/04/LE2.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/04/LE3.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/04/LE4.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/09/Decreto-Ejecutivo-No.-16-de-31-08-26-2.pdf
-
-### visti-brevi.md
-- https://www.migracion.gob.pa/preguntas-frecuentes/
-- https://www.migracion.gob.pa/wp-content/uploads/2026/04/PM1.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/04/PM12.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/04/PM13.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/04/PM15.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/04/PM16.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/04/PM17.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/04/PM18.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/04/PM3.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/04/PM4.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/04/PM5.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/04/PM6.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/05/14.REQUISITOS-PARA-SOLICITAR-VISA-DE-CORTA-ESTANCIA-POR-TRATAMIENTO-MEDICO-CORREGIDO.pdf
-- https://www.migracion.gob.pa/wp-content/uploads/2026/10/DECRETO-EJECUTIVO-21-DE-13-DE-OCTUBRE-DE-2026.pdf
+## Moduli e atti, con la scheda in cui sono usati
+- Modulo CR1: regole-comuni.md
+- Modulo CR2: regole-comuni.md
+- Modulo CR3: regole-comuni.md
+- Modulo EL2: lavoro.md
+- Modulo LE1: SKILL.md, trattato-paesi-amici.md
+- Modulo LE2: trattato-paesi-amici.md
+- Modulo LE3: trattato-paesi-amici.md
+- Modulo LE4: trattato-paesi-amici.md
+- Modulo NAT2: naturalizzazione.md
+- Modulo NAT5: naturalizzazione.md
+- Modulo PE1: pensione-rendita.md
+- Modulo PE2: pensione-rendita.md
+- Modulo PE3: investimento.md
+- Modulo PE5: investimento.md
+- Modulo PE6: investimento.md
+- Modulo PE7: investimento.md
+- Modulo PM1: visti-brevi.md
+- Modulo PM3: visti-brevi.md
+- Modulo PM4: visti-brevi.md
+- Modulo PM5: visti-brevi.md
+- Modulo PM6: visti-brevi.md
+- Modulo PM7: lavoro.md
+- Modulo PM8: lavoro.md
+- Modulo PM9: lavoro.md
+- Modulo PM11: lavoro.md
+- Modulo PM12: visti-brevi.md
+- Modulo PM13: visti-brevi.md
+- Modulo PM14: visti-brevi.md
+- Modulo PM15: visti-brevi.md
+- Modulo PM16: visti-brevi.md
+- Modulo PM17: visti-brevi.md
+- Modulo PM18: visti-brevi.md
+- Modulo RD1: famiglia.md
+- Modulo RD2: famiglia.md
+- Modulo RD3: famiglia.md
+- Modulo RE1: studio-ricerca-religiosi.md
+- Modulo RE2: studio-ricerca-religiosi.md
+- Modulo RE3: studio-ricerca-religiosi.md
+- Modulo RE4: studio-ricerca-religiosi.md
+- Modulo RF1: famiglia.md
+- Modulo RI1: investimento.md
+- Modulo RI2: investimento.md
+- Modulo RL1: lavoro.md
+- Modulo RP1: regole-comuni.md
+- Modulo RP2: investimento.md
+- Modulo RP3: investimento.md
+- Modulo RP6: investimento.md
+- Modulo RR1: studio-ricerca-religiosi.md
+- Modulo RR2: studio-ricerca-religiosi.md
+- Modulo RRL1: studio-ricerca-religiosi.md
+- Modulo RT1: lavoro.md
+- Modulo RT2: lavoro.md
+- Modulo RT3: lavoro.md
+- Modulo RT4: lavoro.md
+- Modulo RT5: lavoro.md
+- Modulo RT6: lavoro.md
+- Modulo RT7: lavoro.md
+- Modulo RTP1: lavoro.md
+- Modulo RTP2: lavoro.md
+- Modulo RTP7: lavoro.md
+- Modulo RTP9: lavoro.md
+- Modulo RTP10: lavoro.md
+- Modulo RTP11: lavoro.md
+- Modulo RTP12: lavoro.md
+- Modulo RTP13: lavoro.md
+- Modulo RTP14: lavoro.md
+- Decreto Ejecutivo 16 del 31 agosto 2026: trattato-paesi-amici.md
+- Decreto Ejecutivo 17 dell'8 settembre 2026: investimento.md
+- Decreto Ejecutivo 21 del 13 ottobre 2026: visti-brevi.md
+- Decreto Ejecutivo 226 del 20 luglio 2021: trattato-paesi-amici.md
+- Decreto Ejecutivo 238 del 10 giugno 2019: lavoro.md
+- Decreto Ejecutivo 3 del 6 febbraio 2026: studio-ricerca-religiosi.md
+- Decreto Ejecutivo 5 del 13 marzo 2026: regole-comuni.md
+- Decreto Ejecutivo 6 del 20 marzo 2026: studio-ricerca-religiosi.md
+- Decreto Ejecutivo 7 del 17 aprile 2026: lavoro.md
+- Resolución 17405 del 29 agosto 2019: regole-comuni.md
+- Resolución 51973 del 10 settembre 2026: naturalizzazione.md
+- Diagramma ufficiale della naturalizzazione: naturalizzazione.md
+- Lista di controllo PPT-SENACYT: studio-ricerca-religiosi.md
+- Modulo PPSH del 2026: regole-comuni.md
+- Modulo PPT-SEP-DPF di ottobre 2026: investimento.md
+- Modulo PPT-SEP-IBM di ottobre 2026: investimento.md
+- Modulo PPT-SEP-IM di ottobre 2026: investimento.md
+- Modulo PRT-RMG: regole-comuni.md
+- Modulo del ritorno volontario: regole-comuni.md
+- Modulo per l'esenzione di veicoli: pensione-rendita.md

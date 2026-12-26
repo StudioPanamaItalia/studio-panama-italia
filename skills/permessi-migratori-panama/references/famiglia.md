@@ -4,10 +4,10 @@ Consultazione: 25 dicembre 2026. Si aggiungono i requisiti di `regole-comuni.md`
 
 | Via | Chi | Importi | Percorso | Fonte |
 |---|---|---|---|---|
-| Coniuge di panamense (PPT-2, PPT-3) | Matrimonio con convivenza stabile | 250 | 2 anni, poi permanente | https://www.migracion.gob.pa/wp-content/uploads/2026/04/RD1.pdf |
-| Familiare di residente permanente o di cittadino (PPT-7) | Coniuge, figli minori, familiari con disabilità, genitori a carico; figli 18-25 se studenti | 250 + 800 | 2 anni, poi permanente | https://www.migracion.gob.pa/wp-content/uploads/2026/04/RD2.pdf |
-| Genitore di figlio panamense (PPT-FEHP) | Figlio di almeno 5 anni | 250 + 800 | 2 anni, poi permanente | https://www.migracion.gob.pa/wp-content/uploads/2026/04/RD3.pdf |
-| Familiare di residente temporaneo (PRT-FAM) | Coniuge, figli minori, genitori; figli 18-25 se studenti | 250 + 800 | Annuale, fino a 6 anni | https://www.migracion.gob.pa/wp-content/uploads/2026/04/RF1.pdf |
+| Coniuge di panamense (PPT-2, PPT-3) | Matrimonio con convivenza stabile | 250 | 2 anni, poi permanente | modulo RD1 |
+| Familiare di residente permanente o di cittadino (PPT-7) | Coniuge, figli minori, familiari con disabilità, genitori a carico; figli 18-25 se studenti | 250 + 800 | 2 anni, poi permanente | modulo RD2 |
+| Genitore di figlio panamense (PPT-FEHP) | Figlio di almeno 5 anni | 250 + 800 | 2 anni, poi permanente | modulo RD3 |
+| Familiare di residente temporaneo (PRT-FAM) | Coniuge, figli minori, genitori; figli 18-25 se studenti | 250 + 800 | Annuale, fino a 6 anni | modulo RF1 |
 
 ## Coniuge di panamense
 Certificato di matrimonio e di nascita del coniuge dal Registro Civil, copia autenticata della cédula, lettera di responsabilità, prova del domicilio coniugale. È prevista un'intervista, da cui si può essere esonerati con due figli panamensi in comune.

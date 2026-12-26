@@ -5,13 +5,13 @@ description: Orientarsi fra i permessi migratori di Panama e trovare requisiti, 
 
 # Permessi migratori di Panama
 
-Schede ricavate dai documenti pubblicati dal Servicio Nacional de Migración (migracion.gob.pa) e dalle norme che citano, consultati il 25 dicembre 2026. Sono sintesi in italiano: il testo che fa fede è quello ufficiale in spagnolo, collegato in ogni scheda.
+Schede ricavate dai documenti pubblicati dal Servicio Nacional de Migración (migracion.gob.pa) e dalle norme che citano, consultati il 25 dicembre 2026. Sono sintesi in italiano: il testo che fa fede è quello ufficiale in spagnolo. Ogni scheda indica il codice del modulo o il numero dell'atto da cui è ricavata.
 
 ## Come lavorare
 
 1. Raccogliere i fatti che decidono la via: cittadinanze possedute, scopo (vivere, lavorare, investire, studiare, raggiungere un familiare), reddito o pensione e se è vitalizia, capitale disponibile e sua provenienza, familiari da includere, posizione migratoria attuale se la persona è già a Panama.
 2. Individuare le vie possibili con la tabella qui sotto e aprire solo i file di riferimento che servono.
-3. Per ogni via riportare: codice del permesso, soglia, documenti specifici, importi ufficiali, durata e passaggio alla permanenza, fonte con link e data di consultazione.
+3. Per ogni via riportare: codice del permesso, soglia, documenti specifici, importi ufficiali, durata e passaggio alla permanenza, fonte (codice del modulo o numero dell'atto) e data di consultazione.
 4. Aggiungere i requisiti comuni da `references/regole-comuni.md`.
 5. Controllare `references/novita-2026.md`: diverse regole sono cambiate nel 2026 e molte guide in rete riportano ancora quelle vecchie.
 

@@ -19,9 +19,9 @@ Consultazione: 25 dicembre 2026. Si aggiungono i requisiti di `regole-comuni.md`
 **Pensione italiana in euro**: serve la conversione in dollari emessa da un ente competente (art. 247 DE 320/2008), oltre ad apostille e traduzione a Panama.
 
 **Base**: Ley 9 del 24 giugno 1987.
-**Fonte**: https://www.migracion.gob.pa/wp-content/uploads/2026/04/PE2.pdf
+**Fonte**: modulo PE2
 
-**Importazione di un veicolo**: pensionati e titolari di rendita possono chiedere un'esenzione ogni due anni; il modulo precisa che il dazio di importazione si paga, mentre sono esclusi ISC e ITBMS. Fonte: https://www.migracion.gob.pa/wp-content/uploads/2026/06/2-REQUISITOS-PARA-LAS-EXONERACIONES-DE-VEHICULOS.pdf
+**Importazione di un veicolo**: pensionati e titolari di rendita possono chiedere un'esenzione ogni due anni; il modulo precisa che il dazio di importazione si paga, mentre sono esclusi ISC e ITBMS. Fonte: modulo per l'esenzione di veicoli
 
 ## Titolare di rendita (artt. 196-199 DE 320/2008)
 
@@ -29,4 +29,4 @@ Consultazione: 25 dicembre 2026. Si aggiungono i requisiti di `regole-comuni.md`
 **Durata**: 5 anni, prorogabile per uguale periodo.
 **Capitale necessario**: non indicato, perché dipende dal tasso offerto. Si ricava dal tasso annuo ottenuto: capitale = 10.200 diviso il tasso.
 **Attenzione**: il ritiro del deposito o il venir meno delle condizioni fa perdere i benefici.
-**Fonte**: https://www.migracion.gob.pa/wp-content/uploads/2026/04/PE1.pdf
+**Fonte**: modulo PE1

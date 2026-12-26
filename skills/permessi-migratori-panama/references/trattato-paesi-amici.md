@@ -18,7 +18,7 @@ Consultazione: 25 dicembre 2026. A ogni scheda si aggiungono i requisiti di `reg
 **Familiari a carico**: lettera di responsabilità e rimpatrio autenticata, prova di parentela, prova di domicilio; se maggiorenni, certificato di stato libero e di studi.
 
 **Base**: Ley 15 del 1° febbraio 1966, Resolución 4803 del 30 marzo 2012, DL 3/2008, DE 320/2008.
-**Fonte**: https://www.migracion.gob.pa/wp-content/uploads/2026/04/LE1.pdf
+**Fonte**: modulo LE1
 
 Sull'assenza prolungata da Panama vedere l'eccezione prevista per questa categoria in `regole-comuni.md`.
 
@@ -40,7 +40,7 @@ Andorra, Argentina, Australia, Austria, Belgio, Brasile, Canada, Cile, Cipro, Co
 La residenza non sostituisce il permesso di lavoro, che si chiede al MITRADEL.
 
 **Base**: DE 416/2012, modificato dai DE 197 e 226 del 2021 e dal DE 16/2026.
-**Fonti**: https://www.migracion.gob.pa/wp-content/uploads/2026/04/LE2.pdf · https://www.migracion.gob.pa/wp-content/uploads/2026/04/DECRETO_226.pdf · https://www.migracion.gob.pa/wp-content/uploads/2026/09/Decreto-Ejecutivo-No.-16-de-31-08-26-2.pdf
+**Fonti**: modulo LE2 · Decreto Ejecutivo 226 del 20 luglio 2021 · Decreto Ejecutivo 16 del 31 agosto 2026
 
 ## Professionista straniero (PPT-PROF, poi PRP-PROF)
 
@@ -48,7 +48,7 @@ La residenza non sostituisce il permesso di lavoro, che si chiede al MITRADEL.
 **Percorso**: provvisoria, poi permanente; il modulo non indica la durata della fase provvisoria. **Importi**: 250 + 800.
 **Documenti specifici**: diploma di laurea, master o dottorato apostillato o autenticato; per i titoli esteri, certificazione di omologazione. Un diploma panamense porta il timbro di copia conforme dell'università.
 **Base**: DE 804 del 9 ottobre 2012.
-**Fonte**: https://www.migracion.gob.pa/wp-content/uploads/2026/04/LE3.pdf
+**Fonte**: modulo LE3
 
 ## Ex diplomatici ed ex funzionari di organismi internazionali
 
@@ -56,4 +56,4 @@ La residenza non sostituisce il permesso di lavoro, che si chiede al MITRADEL.
 **Importi**: 250 + 800.
 **Documenti specifici**: certificazione del ministero degli esteri di origine o dell'organismo, riconoscimenti del governo panamense, studi universitari, lettera del Ministerio de Relaciones Exteriores di Panama.
 **Base**: DE 415 del 13 giugno 2012.
-**Fonte**: https://www.migracion.gob.pa/wp-content/uploads/2026/04/LE4.pdf
+**Fonte**: modulo LE4
